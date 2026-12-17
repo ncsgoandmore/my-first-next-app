@@ -18,6 +18,9 @@ npm run dev
 - `/about/Counter` — клиентская кнопка со счётчиком, подключённая к странице About.
 - `/blog/nextjs-vvedenie` и `/blog/react-osnovy` — статические страницы, созданные через `generateStaticParams` и динамический сегмент `[slug]`.
 - `/api/hello` — GET-маршрут, возвращающий `{"message":"Hello from Next.js!"}`.
+- `/server-demo` — асинхронный Server Component с серверным временем; сообщение выводится в терминал сервера.
+- `/client-demo` — Client Component со счётчиком и вызовом Server Action `greet` из `app/actions.ts`.
+- `/products/1` и `/products/2` — динамический маршрут карточки товара: данные готовит сервер, кнопка «В корзину» работает на клиенте. Для неизвестного id выводится «Товар не найден».
 
 ## Краткие ответы
 
