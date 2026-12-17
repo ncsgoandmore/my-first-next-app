@@ -9,3 +9,11 @@ a { color: #236b86; }
 button { padding: 12px 20px; border-radius: 10px; border: 0; background: #276f80; color: white; font-size: 1rem; cursor: pointer; }
 button:hover { background: #19586a; }
 .card { background: white; border-radius: 18px; padding: 25px; margin: 18px 0; box-shadow: 0 5px 18px #173b5515; }
+nav a.active { color: #ffd66b; text-decoration: underline; text-underline-offset: 5px; }
+.demo-strip { max-width: 850px; margin: 16px auto 0; padding: 0 24px; }
+.demo-strip button { background: #6556a6; }
+.layout-box { border-left: 5px solid #2a7f8e; background: #e7f3f5; padding: 14px 18px; border-radius: 10px; }
+aside { float: left; width: 210px; margin-right: 28px; }
+aside a { display: block; padding: 9px 12px; border-radius: 8px; text-decoration: none; }
+aside a.active { background: #173b55; color: white; }
+.course-content { margin-left: 245px; }

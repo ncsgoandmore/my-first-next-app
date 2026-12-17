@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import type { ReactNode } from "react";
 import "./globals.css";
+import Nav from "./components/Nav";
+import PersistenceProbe from "./components/PersistenceProbe";
 
 export const metadata: Metadata = { title: "Моё первое приложение Next.js", description: "Практическая работа: App Router, Server и Client Components" };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="ru"><body><nav><Link href="/">Главная</Link><Link href="/about">О проекте</Link><Link href="/blog/nextjs-vvedenie">Блог</Link></nav>{children}</body></html>;
+interface RootLayoutProps { children: ReactNode; }
+
+export default function RootLayout({ children }: RootLayoutProps) {
+  return <html lang="ru"><body><Nav /><div className="demo-strip"><PersistenceProbe label="layout" /></div>{children}</body></html>;
 }

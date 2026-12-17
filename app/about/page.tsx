@@ -1,10 +1,5 @@
-import Counter from "./Counter";
+import Link from "next/link";
 
-async function getInfo() {
-  return { title: "О проекте", description: "Данные получены на сервере без useEffect." };
-}
-
-export default async function AboutPage() {
-  const info = await getInfo();
-  return <main><h1>{info.title}</h1><p>{info.description}</p><div className="card"><p>Кнопка ниже относится к Client Component и умеет менять состояние.</p><Counter /></div></main>;
+export default function AboutPage() {
+  return <main><h1>О нас</h1><p>Мы изучаем Next.js и файловую маршрутизацию App Router.</p><div className="card"><h2>Как проверить layout и template</h2><p>Нажмите «+1» в блоке layout и в блоке template, затем перейдите по ссылке ниже.</p><p>layout.tsx сохраняет состояние при переходе между дочерними страницами, а template.tsx создаёт новый экземпляр и сбрасывает счётчик.</p><Link href="/blog">Перейти в блог</Link></div></main>;
 }
